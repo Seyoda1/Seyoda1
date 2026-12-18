@@ -2,9 +2,14 @@
 
 ### Full Stack Developer | Backend Focused
 
-I'm a Computer Science student at **Zagazig University**, interested in building web applications and developing reliable backend systems.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ai-sayed-ibrahiem)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Seyoda1)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat&logo=codeforces&logoColor=white)](https://codeforces.com/profile/alsayedaboroheem)
+[![Gmail](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:alsayedaboroheem@gmail.com)
 
-I have around 2 years of learning, coding, and hands-on practice, and I'm continuously improving my skills through projects and problem solving.
+I'm a Computer Science student at **Zagazig University**, passionate about software development and building practical web applications.
+
+I enjoy solving problems, exploring new technologies, and developing reliable backend solutions while continuously growing as a Full Stack Developer.
 
 ---
 
@@ -44,16 +49,6 @@ I have around 2 years of learning, coding, and hands-on practice, and I'm contin
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Seyoda1&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Seyoda1&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-### 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ai-sayed-ibrahiem)
-
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/alsayedaboroheem)
-
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alsayedaboroheem@gmail.com)
 
 ---
 
